@@ -4,9 +4,9 @@
 
 FiveM scripts for **Legacy** and **Enhanced** servers, made for Qbox, QBCore and ESX.
 
-[![Store](https://img.shields.io/badge/Store-bhuviscripts.com-2C7BE5?style=for-the-badge)](https://bhuviscripts.com)
-[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3kcetTHW6T)
-[![YouTube](https://img.shields.io/badge/YouTube-Previews-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bhuvi-scripts)
+[![Shop scripts](assets/shop-scripts.svg)](https://bhuviscripts.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3kcetTHW6T)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bhuvi-scripts)
 
 ![Qbox](https://img.shields.io/badge/Qbox-supported-1f6feb?style=flat-square)
 ![QBCore](https://img.shields.io/badge/QBCore-supported-1f6feb?style=flat-square)
