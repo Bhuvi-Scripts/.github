@@ -18,17 +18,6 @@ FiveM scripts for **Legacy** and **Enhanced** servers, made for Qbox, QBCore and
 
 ---
 
-## Scripts
-
-| | Script | What it does |
-|:-:|---|---|
-| 🏛️ | **[CityHub](https://bhuviscripts.com/package/cityhub-city-hall-jobs-management-tablet-7715371)** | City Hall, job center and boss menu in one system. Licenses and IDs at the clerk desk, a job portal with custom job ads, a `/job` work tablet, payroll with payslips, and employment ID cards that are verified live. [Watch the preview](https://www.youtube.com/watch?v=DfmTZblHiag) |
-| 🧾 | **[Bhuvi Billing](https://bhuviscripts.com/package/bhuvi-billing-invoices-police-fines-business-billing-qbox-qbcore-esx-7778819)** | A full billing system in one wallet-style menu. Employees bill nearby players, citizens pay from the bank in full or in installments, and managers approve, refund and track invoices. Includes disputes, recurring bills, late fees and 62 built-in police fines. |
-
-<sub>Both scripts support Qbox, QBCore and ESX Legacy. Full feature lists, requirements and previews are on each store page.</sub>
-
----
-
 ## How we build
 
 - **Server-side checks.** Prices, roles, totals and payouts are checked on the server, not trusted from the client.
