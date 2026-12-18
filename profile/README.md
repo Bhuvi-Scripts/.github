@@ -2,8 +2,6 @@
 
 # Bhuvi Scripts
 
-### Built properly, supported properly.
-
 FiveM scripts for **Legacy** and **Enhanced** servers, made for Qbox, QBCore and ESX.
 
 [![Tebex Store](https://img.shields.io/badge/Store-Tebex-2C7BE5?style=for-the-badge)](https://bhuvi-scripts.tebex.io)
